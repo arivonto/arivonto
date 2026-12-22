@@ -79,6 +79,5 @@ I am open to collaborations in Odoo Community customization, ERP and CRM workflo
 [Visit my professional portfolio](https://airiv.id) · [Discuss your project on FreelanceERP](https://freelanceerp.com/freelancer/arivonto)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-airiv.id-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://airiv.id)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arivontowiryo)
 [![FreelanceERP](https://img.shields.io/badge/FreelanceERP-Profile-334155?style=for-the-badge)](https://freelanceerp.com/freelancer/arivonto)
 
