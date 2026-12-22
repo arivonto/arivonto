@@ -1,12 +1,46 @@
-# 👋 Hello, I'm Boedi Arivianto Ontowiryo
+# 👋 Hello there!
 
-**AI-Assisted ERP & Web Application Builder | AIRIV**
+I'm **Boedi Arivianto Ontowiryo**, an AI-Assisted ERP & Web Application Builder at AIRIV, based in Indonesia. With 25 years of Management Information Systems experience, I turn business requirements into practical Odoo, ERP, CRM and web application workflows through AI-assisted development and systematic testing.
 
-Based in Indonesia, I bring 25 years of Management Information Systems experience to practical software development. I translate business requirements into working ERP, CRM and web application workflows, using AI-assisted development, systematic testing and real business scenarios.
+# 🚀 Technologies & Platforms I Work With
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-airiv.id-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://airiv.id)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arivontowiryo)
-[![FreelanceERP](https://img.shields.io/badge/FreelanceERP-Profile-334155?style=for-the-badge)](https://freelanceerp.com/freelancer/arivonto)
+<table>
+  <tr>
+    <td align="center"><strong>ERP &amp; Data</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo">
+      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Web Applications</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+      <img src="https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Infrastructure</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
+      <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian">
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>AI-assisted development &amp; QA</strong></td>
+    <td align="left">
+      <img src="https://img.shields.io/badge/ChatGPT-0F766E?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+      <img src="https://img.shields.io/badge/Codex-334155?style=for-the-badge" alt="Codex">
+      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Featured project: EXIM Trade Suite
 
@@ -36,46 +70,6 @@ An integrated, free Odoo 20 Community suite for Indonesian trading, export and i
 
 [Explore more AIRIV Odoo apps](https://apps.odoo.com/apps/modules/browse?search=airiv) · [Browse repositories](https://github.com/arivonto?tab=repositories)
 
-## 🛠️ Technologies & platforms I work with
-
-<table>
-  <tr>
-    <td><strong>ERP &amp; Data</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo">
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Web Applications</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-      <img src="https://img.shields.io/badge/Next.js-111827?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Infrastructure</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu">
-      <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian">
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-      <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare">
-    </td>
-  </tr>
-  <tr>
-    <td><strong>AI-assisted development &amp; QA</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/ChatGPT-0F766E?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
-      <img src="https://img.shields.io/badge/Codex-334155?style=for-the-badge" alt="Codex">
-      <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-    </td>
-  </tr>
-</table>
-
 ## 🤝 Let's build something useful
 
 I am open to collaborations in Odoo Community customization, ERP and CRM workflow design, export-import solutions and business web applications.
@@ -83,3 +77,8 @@ I am open to collaborations in Odoo Community customization, ERP and CRM workflo
 **Business requirements → AI-assisted implementation → Verification → Practical delivery**
 
 [Visit my professional portfolio](https://airiv.id) · [Discuss your project on FreelanceERP](https://freelanceerp.com/freelancer/arivonto)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-airiv.id-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://airiv.id)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arivontowiryo)
+[![FreelanceERP](https://img.shields.io/badge/FreelanceERP-Profile-334155?style=for-the-badge)](https://freelanceerp.com/freelancer/arivonto)
+
